@@ -1,8 +1,18 @@
 # Artur (zyctt1)
 
-Founder and creator of **ATARprepAI** — an AI study platform that generates practice exams, marks written answers against real rubrics, and turns a student's own notes into revision material. I build AI-powered products end to end: backend, frontend, payments, and the model plumbing in between.
+Founder and creator of **[ATARprepAI](https://www.atarprepai.com)** — the AI study platform built for Australian ATAR students, and for the teachers setting their work.
 
-[![Visit ATARprepAI](https://img.shields.io/badge/Visit-atarprepai.com-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.atarprepai.com)
+Give it a subject, a topic, or your own notes and it writes a full practice paper in about a minute — multiple choice, short answer and extended response, with real graphs and diagrams drawn into the questions instead of described. Then it marks what you actually write, criterion by criterion, remembers what you got wrong, and sends you straight back into those topics next session. It is the difference between doing practice questions and being taught by them.
+
+- **Practice papers on demand** — any subject, any topic, any length, generated on the spot. Never the same paper twice.
+- **Written answers genuinely marked** — extended responses graded against criteria with per-point feedback and a model answer, not a keyword match.
+- **Your material in, revision out** — drop in your notes, a PDF or a photo of the whiteboard and get back a quiz, a flashcard set and a summary.
+- **A full study toolkit** — flashcards, spaced review, exam mode with a real paper clock, and a community library of student-made quizzes and decks.
+- **Teachers, not just students** — worksheets, assignments and homework that mark themselves, with the class breakdown waiting when the marks land.
+
+Free to start, no card required.
+
+[![Try ATARprepAI](https://img.shields.io/badge/Try_it-atarprepai.com-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.atarprepai.com)
 
 ## Tech Stack
 
