@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" aria-labelledby="title desc">
+  <title id="title">Artur Stryzhak — creative developer and product builder</title>
+  <desc id="desc">A midnight-blue identity card with a yellow A monogram and slowly rotating orbital lines. Perth, Australia. Design, engineering and AI.</desc>
+  <defs>
+    <radialGradient id="wash" cx="78%" cy="40%" r="65%"><stop stop-color="#24465C"/><stop offset="1" stop-color="#101E31"/></radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9E771"/><stop offset=".48" stop-color="#AACBD3" stop-opacity=".35"/><stop offset="1" stop-color="#E9E771" stop-opacity=".8"/></linearGradient>
+    <clipPath id="bounds"><rect width="960" height="348" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .mono { font-family: 'Courier New', monospace; }
+    .orbit { transform-origin: 746px 165px; animation: orbit 28s linear infinite; }
+    .reverse { animation-direction: reverse; animation-duration: 36s; }
+    .signal { animation: signal 6s ease-in-out infinite; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes signal { 0%,100% { opacity:.45; } 50% { opacity:1; } }
+    @media (prefers-reduced-motion: reduce) { .orbit,.signal { animation: none; } }
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="960" height="348" fill="#101E31"/>
+    <rect width="960" height="348" fill="url(#wash)"/>
+    <path d="M574 30V277M48 295H912" fill="none" stroke="#AACBD3" stroke-opacity=".18"/>
+    <g class="mono" fill="#BDD0D8" font-size="12" letter-spacing="2">
+      <text x="48" y="48">DESIGN / ENGINEERING / AI</text>
+    </g>
+    <text class="sans" x="44" y="132" fill="#F3F4ED" font-size="78" font-weight="700" letter-spacing="-4">Artur</text>
+    <text x="44" y="213" fill="#E9E771" font-family="Georgia, 'Times New Roman', serif" font-size="83" font-style="italic" letter-spacing="-4">Stryzhak.</text>
+    <text class="sans" x="48" y="254" fill="#D0DCE2" font-size="18">Creative developer. Product builder.</text>
+    <g fill="none" stroke="#AACBD3" stroke-opacity=".2">
+      <circle cx="746" cy="165" r="118"/>
+      <circle cx="746" cy="165" r="133" stroke-dasharray="1 12"/>
+      <path d="M604 165H624M868 165H888M746 23V43M746 287V277"/>
+    </g>
+    <g class="orbit" fill="none" stroke="url(#ring)" stroke-width="1.25">
+      <ellipse cx="746" cy="165" rx="122" ry="63" transform="rotate(-35 746 165)"/>
+      <circle cx="644" cy="221" r="4" fill="#E9E771" stroke="#E9E771"/>
+    </g>
+    <g class="orbit reverse" fill="none" stroke="#AACBD3" stroke-width="1" stroke-opacity=".6">
+      <ellipse cx="746" cy="165" rx="79" ry="120" transform="rotate(-25 746 165)"/>
+      <circle cx="797" cy="65" r="3" fill="#AACBD3"/>
+    </g>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M687 223L740 99H753L807 223H780L746 139L713 223Z" fill="#E9E771" fill-opacity=".06" stroke="#E9E771" stroke-width="2"/>
+      <path d="M718 190H775" stroke="#E9E771" stroke-width="2"/>
+      <path d="M740 99L746 139M687 223H713M780 223H807" stroke="#E9E771" stroke-opacity=".5"/>
+    </g>
+    <circle class="signal" cx="746" cy="165" r="3" fill="#F3F4ED"/>
+    <g class="mono" fill="#BDD0D8" font-size="12" letter-spacing="1.1">
+      <text x="48" y="322">PERTH, AUSTRALIA</text>
+      <text x="912" y="322" text-anchor="end">@ZYCTT1</text>
+    </g>
+  </g>
+</svg>

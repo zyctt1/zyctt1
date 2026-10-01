@@ -1,52 +1,58 @@
-# Artur (zyctt1)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-static.svg">
+  <img src="./assets/header.svg" width="100%" alt="Artur Stryzhak — creative developer and product builder in Perth, Australia. Design, engineering and AI.">
+</picture>
 
-Founder and creator of **[ATARprepAI](https://www.atarprepai.com)** — the AI study platform built for Australian ATAR students, and for the teachers setting their work.
+# Hey, I'm Artur.
 
-Give it a subject, a topic, or your own notes and it writes a full practice paper in about a minute — multiple choice, short answer and extended response, with real graphs and diagrams drawn into the questions instead of described. Then it marks what you actually write, criterion by criterion, remembers what you got wrong, and sends you straight back into those topics next session. It is the difference between doing practice questions and being taught by them.
+I design and build websites, web apps, and AI-powered products. I’m the founder of **[ATARprepAI](https://www.atarprepai.com)** and the designer and developer behind **[Stratum](https://portfolio-chi-dun-53.vercel.app)**, a two-person studio in Perth.
 
-- **Practice papers on demand** — any subject, any topic, any length, generated on the spot. Never the same paper twice.
-- **Written answers genuinely marked** — extended responses graded against criteria with per-point feedback and a model answer, not a keyword match.
-- **Your material in, revision out** — drop in your notes, a PDF or a photo of the whiteboard and get back a quiz, a flashcard set and a summary.
-- **A full study toolkit** — flashcards, spaced review, exam mode with a real paper clock, and a community library of student-made quizzes and decks.
-- **Teachers, not just students** — worksheets, assignments and homework that mark themselves, with the class breakdown waiting when the marks land.
+From the first design to the database, billing, and the little interactions that make a product feel right — I like making the whole thing work.
 
-Free to start, no card required.
+**[Portfolio ↗](https://portfolio-chi-dun-53.vercel.app)** · **[ATARprepAI ↗](https://www.atarprepai.com)** · **[Get in touch ↗](mailto:arturstry@gmail.com)**
 
-[![Try ATARprepAI](https://img.shields.io/badge/Try_it-atarprepai.com-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.atarprepai.com)
+<a href="https://portfolio-chi-dun-53.vercel.app"><img src="./assets/portfolio.svg" width="100%" alt="Explore my portfolio at Stratum — websites, web apps, and the thinking behind them."></a>
 
-## Tech Stack
+## What I'm building
 
-Everything ATARprepAI actually runs on.
+### ATARprepAI
 
-**Languages**
+**A better way to practise for Australian ATAR exams.**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+An AI study platform for Year 11 and 12 students: exam-style questions, written-answer feedback against marking criteria, flashcards, and revision from your own notes. Built around a simple loop: practise, find the gaps, and know what to work on next.
 
-**Backend**
+`Python` `Flask` `PostgreSQL` `JavaScript` `WebGL` `AI` `Stripe`
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Jinja](https://img.shields.io/badge/Jinja-B41717?style=flat-square&logo=jinja&logoColor=white)
-![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
+[Try ATARprepAI ↗](https://www.atarprepai.com)
 
-**Data & Infrastructure**
+### Stratum
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Websites with design and engineering in the same room.**
 
-**AI & Services**
+A two-person studio building websites and web apps. I handle design and engineering — visual identity, interfaces, motion, frontend, and the systems behind them.
 
-![Anthropic Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![PostHog](https://img.shields.io/badge/PostHog-F54E00?style=flat-square&logo=posthog&logoColor=white)
+`Web design` `Creative development` `Motion & 3D` `Full-stack engineering`
 
-## Connect
+[Explore the work ↗](https://portfolio-chi-dun-53.vercel.app/#work) · [Start a project ↗](https://portfolio-chi-dun-53.vercel.app/#contact)
 
-[![Website](https://img.shields.io/badge/Website-atarprepai.com-4F46E5?style=flat-square&logo=googlechrome&logoColor=white)](https://www.atarprepai.com)
-[![GitHub](https://img.shields.io/badge/GitHub-@zyctt1-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zyctt1)
+## My toolkit
+
+| Focus | Tools I work with |
+| :--- | :--- |
+| **Interfaces** | JavaScript, TypeScript, React, Next.js, HTML & CSS |
+| **Motion & 3D** | WebGL, Three.js, GLSL, GSAP |
+| **Backend & data** | Python, Flask, SQLAlchemy, PostgreSQL |
+| **AI & payments** | OpenAI, Stripe |
+| **Shipping & reliability** | Vercel, Cloudflare, Git, Sentry |
+
+## How I like to build
+
+- **Design and code together.** Prototype in the browser and refine through real interactions.
+- **Make AI useful.** Connect it to a clear problem and check the output.
+- **Care about the details.** Speed, accessibility, and reliability are part of the design.
+
+---
+
+**Have something in mind? [Let's build it ↗](https://portfolio-chi-dun-53.vercel.app/#contact)**
+
+<sub>Artur Stryzhak · Perth, Australia · [Portfolio](https://portfolio-chi-dun-53.vercel.app) · [GitHub](https://github.com/zyctt1)</sub>
