@@ -22,11 +22,11 @@ I built the app with Python, Flask, PostgreSQL and JavaScript. I also wrote the 
 
 </details>
 
-<a href="https://portfolio-chi-dun-53.vercel.app"><img src="./assets/portfolio.svg" width="100%" alt="Visit Stratum, our web design studio"></a>
+<a href="https://portfolio-chi-dun-53.vercel.app"><img src="./assets/portfolio.svg" width="100%" alt="Visit Stratum, my web design studio"></a>
 
-**[Stratum](https://portfolio-chi-dun-53.vercel.app)** is the two-person studio I run with Tom. He works with clients from the first call to launch. I design and build each site, including the motion and 3D work.
+**[Stratum](https://portfolio-chi-dun-53.vercel.app)** is my web design and development studio. I work directly with clients from the first sketch to launch, including the visual identity, motion and 3D work.
 
-[Start a project with us](https://portfolio-chi-dun-53.vercel.app/#contact)
+[Start a project with me](https://portfolio-chi-dun-53.vercel.app/#contact)
 
 <details>
 <summary>Pet the cat</summary>
